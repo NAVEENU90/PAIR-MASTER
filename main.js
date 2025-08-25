@@ -1,4 +1,4 @@
-//  cards 6
+//  6 different cards
 const cardImages = {
   "AS": "https://deckofcardsapi.com/static/img/AS.png",
   "KH": "https://deckofcardsapi.com/static/img/KH.png",
