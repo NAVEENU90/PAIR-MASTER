@@ -1,4 +1,4 @@
-// Pick only 6 cards (for 12 total)
+//  cards 6
 const cardImages = {
   "AS": "https://deckofcardsapi.com/static/img/AS.png",
   "KH": "https://deckofcardsapi.com/static/img/KH.png",
@@ -88,7 +88,7 @@ function flipCard() {
 
     if (matchedPairs === 6) {
       stopTimer();
-      setTimeout(() => alert(`🎉 You won in ${moves} moves and ${time} seconds!`), 500);
+      setTimeout(() => alert(`You won in ${moves} moves and ${time} seconds!`), 500);
     }
   } else {
     lockBoard = true;
